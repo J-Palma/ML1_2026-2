@@ -27,7 +27,8 @@
   "clean_images_written": 1576,
   "raw_images_remaining": 1650,
   "partitions_identical_to_v2": true,
-  "model_sha256": "b9c807010f8577ac9adcdb38ceaaedb2b4fd3ab84ec17003163fb00692366569",
+  "model_sha256": "92c60c7761871152f92b491d66b52050d840b77780da56c4d94417e2361715e6",
+  "model_integrity_checked_at": "2026-11-28",
   "test_previously_evaluated": true,
   "evaluation_note": "Mismo test ya evaluado en v2: reevaluación descriptiva, no confirmación independiente.",
   "dataset_audit": {
